@@ -1,0 +1,21 @@
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Notebook autosaves and local settings
+.ipynb_checkpoints/
+.env
+.DS_Store
+Thumbs.db
+
+# Temporary experiment outputs and Colab copies
+/results/*.tmp
+/submitted_results/
+/fresh_results.zip
+
+
+

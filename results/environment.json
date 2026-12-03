@@ -1,0 +1,14 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "versions": {
+    "mqt.bench": "2.4.0",
+    "qiskit": "2.6.2",
+    "qiskit-aer": "0.18.4",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "run_sha256": "dc3ec84ba2c7084fa8088ac44a64a817983ef66784c05147ef17c2c2c9862502"
+}

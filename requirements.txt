@@ -1,0 +1,9 @@
+qiskit==2.6.2
+qiskit-aer==0.18.4
+mqt.bench==2.4.0
+mqt-core==4.2.1
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+python-docx==1.2.0

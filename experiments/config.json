@@ -1,0 +1,1 @@
+{"families":["ghz","wstate","graphstate","qftentangled"],"widths":[3,4,5,6,7],"seed":912,"shots":1536,"repeats":12,"calibration":299,"alpha":0.05,"readout":[0.0,0.02,0.05],"angle_shift":0.6,"placement_blocks":3}
